@@ -1,1 +1,1 @@
-。
+Ryan, Joel. "Some remarks on musical instrument design at STEIM." Contemporary music review 6.1 (1991): 3-17.
