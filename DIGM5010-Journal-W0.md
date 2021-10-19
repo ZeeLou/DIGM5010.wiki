@@ -1,4 +1,4 @@
-codepen：https://codepen.io/ZLou/pen/xxLOJBr
+codepen：https://codepen.io/ZLou/pen/xxLOJBr (Left notes in)
 
 Tutorials:
 
