@@ -1,4 +1,5 @@
-Graphic Notation and Xenakis's UPIC
+_"Sound of the Mood"_
+Inspired by graphic notation and Xenakis's UPIC
 
 UPIC (Unité Polyagogique Informatique CEMAMu) is a computerised musical composition tool, devised by the composer Iannis Xenakis.
 "Physically, the UPIC is a digitizing tablet linked to a computer, which has a vector display. Its functionality is similar to that of the later Fairlight CMI, in that the user draws waveforms and volume envelopes on the tablet, which are rendered by the computer. Once the waveforms have been stored, the user can compose with them by drawing "compositions" on the tablet, with the X-axis representing time, and the Y-axis representing pitch. The compositions can be stretched in duration from a few seconds to an hour. They can also be transposed, reversed, inverted, and subject to a number of algorithmic transformations. The system allows for real-time performance by moving the stylus across the tablet."
