@@ -6,3 +6,4 @@ Bourotte, Rodolphe, and Sharon Kanach. “UPISketch: The UPIC Idea and Its Curre
 
 Hunt, Andy, Marcelo M. Wanderley, and Matthew Paradis. "The importance of parameter mapping in electronic instrument design." Journal of New Music Research 32.4 (2003): 429-440.
 
+Marino, Gérard, Marie-Hélène Serra, and Jean-Michel Raczinski. "The UPIC system: Origins and innovations." Perspectives of New Music (1993): 258-269.
