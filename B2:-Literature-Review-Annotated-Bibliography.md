@@ -1,8 +1,7 @@
 Marino, Gérard, Marie-Hélène Serra, and Jean-Michel Raczinski. "The UPIC system: Origins and innovations." Perspectives of New Music (1993): 258-269.
 advantage:
 > gives a simple description of complex phenomena
-
-able to conduct and perform "avant-garde" music
+> able to conduct and perform "avant-garde" music
 
 real-time requirements
 
